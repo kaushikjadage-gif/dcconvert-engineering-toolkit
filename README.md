@@ -39,6 +39,16 @@ With a /24 address block, VLSM can accommodate four ordinary IPv4 LANs requiring
 ### Data Migration
 Transferring 60 TB at 10 Gbps and 80% effective throughput takes approximately 16 hours and 40 minutes under constant-throughput assumptions.
 
+## Engineering Reference Guides
+
+Use these worked examples and reference tables as companions to the interactive tools:
+
+- [RAID capacity and redundancy](docs/raid-capacity-and-redundancy.md)
+- [IPv4 subnetting and VLSM](docs/ipv4-subnetting-and-vlsm.md)
+- [Data transfer time reference](docs/data-transfer-time-reference.md)
+- [Single-phase and three-phase power](docs/three-phase-power-reference.md)
+- [DCConvert website version history](CHANGELOG.md)
+
 ## About
 Created by Kaushik Jadage, a data center infrastructure professional with 16 years of industry experience.
 
